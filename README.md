@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `assay` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # assay
 
 **Uploads accepted by real content type, not a claimed one — the disguised-file bypass proven blocked both ways in CI.**
